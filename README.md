@@ -6,7 +6,7 @@ Please keep existing files in place under the same names: the reports link to th
 
 | Folder | Bug | Report |
 | --- | --- | --- |
-| [world-map-unreachable](world-map-unreachable) | Baldur's Gate Trilogy: every world map location is unreachable after a scripted area move | To be filed |
+| [world-map-unreachable](world-map-unreachable) | Baldur's Gate Trilogy: every world map location is unreachable after a scripted area move | [gemrb/gemrb#2705](https://github.com/gemrb/gemrb/issues/2705) |
 
 ## world-map-unreachable
 
