@@ -10,6 +10,7 @@ Please keep existing files in place under the same names: the reports link to th
 | [petrified-statue-removed](petrified-statue-removed) | Baldur's Gate Trilogy: Branwen's statue disappears from the Nashkel Carnival after leaving the area | [gemrb/gemrb#2709](https://github.com/gemrb/gemrb/issues/2709), fix in [#2708](https://github.com/gemrb/gemrb/pull/2708) |
 | [ambush-one-way-route](ambush-one-way-route) | Baldur's Gate and Baldur's Gate Trilogy: wrong world map position or travel time after an ambush | [gemrb/gemrb#2710](https://github.com/gemrb/gemrb/issues/2710), fix in [#2711](https://github.com/gemrb/gemrb/pull/2711) |
 | [portrait-column](portrait-column) | Baldur's Gate and Baldur's Gate Trilogy: portraits cut off, overlapping or left behind in parties of 7 to 10 | [gemrb/gemrb#2712](https://github.com/gemrb/gemrb/issues/2712), fix in [#2713](https://github.com/gemrb/gemrb/pull/2713) |
+| [companion-dialogue](companion-dialogue) | Baldur's Gate II and Baldur's Gate Trilogy: a character who starts a dialogue with a non-party character has their line given to the other one | Not filed yet |
 
 ## world-map-unreachable
 
@@ -66,5 +67,21 @@ The portrait column with `MaxPartySize=10`. GemRB is at commit 7be01c551, with a
 | [bg1-patched-6-to-10-to-6.png](portrait-column/bg1-patched-6-to-10-to-6.png) | The same with the patch |
 | [bgt-800x600-unpatched.png](portrait-column/bgt-800x600-unpatched.png) | Baldur's Gate Trilogy at 800x600: 10 members, 7 members after three left, and 7 members after reopening the portrait window |
 | [bgt-800x600-patched.png](portrait-column/bgt-800x600-patched.png) | The same with the patch |
+
+## companion-dialogue
+
+`StartDialogueNoSet` between two characters when the target is not in the party. GemRB is at commit 3635a2b7d, with and without the proposed patch.
+
+| File | Shows |
+| --- | --- |
+| [bg2-unpatched-minsc-to-jaheira.png](companion-dialogue/bg2-unpatched-minsc-to-jaheira.png) | Unmodded Baldur's Gate II, opening dungeon: Minsc talks to Jaheira, and his line is shown as hers |
+| [bg2-patched-minsc-to-jaheira.png](companion-dialogue/bg2-patched-minsc-to-jaheira.png) | The same with the patch: the line is Minsc's |
+| [bgt-unpatched-minsc-to-billy.png](companion-dialogue/bgt-unpatched-minsc-to-billy.png) | Baldur's Gate Trilogy with Unfinished Business, AR0300: Minsc talks to Billy; the wrong line plays, as Billy's |
+| [bgt-unpatched-minsc-to-billy.mp4](companion-dialogue/bgt-unpatched-minsc-to-billy.mp4) | The same, recorded. Billy stays and the quest stops |
+| [bgt-patched-minsc-to-billy.png](companion-dialogue/bgt-patched-minsc-to-billy.png) | With the patch: the right line, from Minsc |
+| [bgt-patched-minsc-to-billy.mp4](companion-dialogue/bgt-patched-minsc-to-billy.mp4) | The same, recorded. Billy runs into the tavern |
+| [bgt-patched-quest-continues.png](companion-dialogue/bgt-patched-quest-continues.png) | With the patch, inside the tavern: the quest continues |
+| [bg2-save-minsc-and-jaheira.zip](companion-dialogue/bg2-save-minsc-and-jaheira.zip) | GemRB save for unmodded Baldur's Gate II with Throne of Bhaal, in the opening dungeon |
+| [bgt-unfinished-business-save-before-billy.zip](companion-dialogue/bgt-unfinished-business-save-before-billy.zip) | GemRB save just before Billy. It needs Baldur's Gate Trilogy and Unfinished Business to load |
 
 Game art in these captures belongs to its respective owners and is shown only to document bugs.
