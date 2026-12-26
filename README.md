@@ -8,7 +8,7 @@ Please keep existing files in place under the same names: the reports link to th
 | --- | --- | --- |
 | [world-map-unreachable](world-map-unreachable) | Baldur's Gate Trilogy: every world map location is unreachable after a scripted area move | [gemrb/gemrb#2705](https://github.com/gemrb/gemrb/issues/2705), fix in [#2707](https://github.com/gemrb/gemrb/pull/2707) |
 | [petrified-statue-removed](petrified-statue-removed) | Baldur's Gate Trilogy: Branwen's statue disappears from the Nashkel Carnival after leaving the area | [gemrb/gemrb#2709](https://github.com/gemrb/gemrb/issues/2709), fix in [#2708](https://github.com/gemrb/gemrb/pull/2708) |
-| [ambush-one-way-route](ambush-one-way-route) | Baldur's Gate and Baldur's Gate Trilogy: wrong world map position or travel time after an ambush | not filed yet |
+| [ambush-one-way-route](ambush-one-way-route) | Baldur's Gate and Baldur's Gate Trilogy: wrong world map position or travel time after an ambush | [gemrb/gemrb#2710](https://github.com/gemrb/gemrb/issues/2710), fix in [#2711](https://github.com/gemrb/gemrb/pull/2711) |
 
 ## world-map-unreachable
 
