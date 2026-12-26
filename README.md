@@ -9,6 +9,7 @@ Please keep existing files in place under the same names: the reports link to th
 | [world-map-unreachable](world-map-unreachable) | Baldur's Gate Trilogy: every world map location is unreachable after a scripted area move | [gemrb/gemrb#2705](https://github.com/gemrb/gemrb/issues/2705), fix in [#2707](https://github.com/gemrb/gemrb/pull/2707) |
 | [petrified-statue-removed](petrified-statue-removed) | Baldur's Gate Trilogy: Branwen's statue disappears from the Nashkel Carnival after leaving the area | [gemrb/gemrb#2709](https://github.com/gemrb/gemrb/issues/2709), fix in [#2708](https://github.com/gemrb/gemrb/pull/2708) |
 | [ambush-one-way-route](ambush-one-way-route) | Baldur's Gate and Baldur's Gate Trilogy: wrong world map position or travel time after an ambush | [gemrb/gemrb#2710](https://github.com/gemrb/gemrb/issues/2710), fix in [#2711](https://github.com/gemrb/gemrb/pull/2711) |
+| [portrait-column](portrait-column) | Baldur's Gate and Baldur's Gate Trilogy: portraits cut off, overlapping or left behind in parties of 7 to 10 | not filed yet |
 
 ## world-map-unreachable
 
@@ -50,5 +51,20 @@ The world map opened from an ambush area. The saves are copies with the ambush c
 | [bgt-patched-after-ambush.png](ambush-one-way-route/bgt-patched-after-ambush.png) | The same with the patch: the map opens between the two places |
 | [bgt-two-way-unpatched-24-hours.png](ambush-one-way-route/bgt-two-way-unpatched-24-hours.png) | Firewine Bridge to AR3300, a 16 hour trip, ambushed halfway: 24 hours left |
 | [bgt-two-way-patched-8-hours.png](ambush-one-way-route/bgt-two-way-patched-8-hours.png) | The same with the patch: 8 hours left |
+
+## portrait-column
+
+The portrait column with `MaxPartySize=10`. GemRB is at commit 7be01c551, with and without the proposed patch. The empty frame in the Baldur's Gate Trilogy pictures belongs to a companion without a portrait.
+
+| File | Shows |
+| --- | --- |
+| [bgt-unpatched-10-members.png](portrait-column/bgt-unpatched-10-members.png) | Baldur's Gate Trilogy at 1280x800, a save with 10 members just loaded: the ninth portrait is cut off, the tenth is missing |
+| [bgt-patched-10-members.png](portrait-column/bgt-patched-10-members.png) | The same with the patch |
+| [bgt-unpatched-10-to-6.png](portrait-column/bgt-unpatched-10-to-6.png) | The column with 10, 9, 8, 7 and 6 members, as four leave |
+| [bgt-patched-10-to-6.png](portrait-column/bgt-patched-10-to-6.png) | The same with the patch |
+| [bg1-unpatched-6-to-10-to-6.png](portrait-column/bg1-unpatched-6-to-10-to-6.png) | Plain Baldur's Gate at 1280x800, with 6, 7, 8, 9, 10, 9, 8, 7 and 6 members |
+| [bg1-patched-6-to-10-to-6.png](portrait-column/bg1-patched-6-to-10-to-6.png) | The same with the patch |
+| [bgt-800x600-unpatched.png](portrait-column/bgt-800x600-unpatched.png) | Baldur's Gate Trilogy at 800x600: 10 members, 7 members after three left, and 7 members after reopening the portrait window |
+| [bgt-800x600-patched.png](portrait-column/bgt-800x600-patched.png) | The same with the patch |
 
 Game art in these captures belongs to its respective owners and is shown only to document bugs.
