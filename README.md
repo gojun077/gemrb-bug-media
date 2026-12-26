@@ -8,6 +8,7 @@ Please keep existing files in place under the same names: the reports link to th
 | --- | --- | --- |
 | [world-map-unreachable](world-map-unreachable) | Baldur's Gate Trilogy: every world map location is unreachable after a scripted area move | [gemrb/gemrb#2705](https://github.com/gemrb/gemrb/issues/2705), fix in [#2707](https://github.com/gemrb/gemrb/pull/2707) |
 | [petrified-statue-removed](petrified-statue-removed) | Baldur's Gate Trilogy: Branwen's statue disappears from the Nashkel Carnival after leaving the area | [gemrb/gemrb#2709](https://github.com/gemrb/gemrb/issues/2709), fix in [#2708](https://github.com/gemrb/gemrb/pull/2708) |
+| [ambush-one-way-route](ambush-one-way-route) | Baldur's Gate and Baldur's Gate Trilogy: wrong world map position or travel time after an ambush | not filed yet |
 
 ## world-map-unreachable
 
@@ -34,5 +35,20 @@ The BGT area script creates Branwen as a statue in the Carnival (AR3800). GemRB 
 | [patched-after-tent.png](petrified-statue-removed/patched-after-tent.png) | With the proposed patch, the statue is still there |
 | [patched-tent-visit.mp4](petrified-statue-removed/patched-tent-visit.mp4) | The same visit with the patch, recorded |
 | [patched-after-leaving-map.png](petrified-statue-removed/patched-after-leaving-map.png) | With the patch, after also travelling to AR3700 and back; GemRB at commit ca0f85f51 with other local fixes |
+
+## ambush-one-way-route
+
+The world map opened from an ambush area. The saves are copies with the ambush chance raised so that it always happens. GemRB is at commit 7be01c551, with and without the proposed patch.
+
+| File | Shows |
+| --- | --- |
+| [bg1-unpatched-after-ambush.png](ambush-one-way-route/bg1-unpatched-after-ambush.png) | Plain Baldur's Gate, ambushed between Nashkel and the mines: the party is shown at AR5500, which is marked visited |
+| [bg1-patched-after-ambush.png](ambush-one-way-route/bg1-patched-after-ambush.png) | The same with the patch: AR5500 stays hidden, and the mines can be reached |
+| [bg1-patched-at-mines.png](ambush-one-way-route/bg1-patched-at-mines.png) | With the patch, after travelling on to the mines |
+| [bgt-before-travel.png](ambush-one-way-route/bgt-before-travel.png) | Baldur's Gate Trilogy: the map at Firewine Bridge, before travelling to Ulcaster |
+| [bgt-unpatched-after-ambush.png](ambush-one-way-route/bgt-unpatched-after-ambush.png) | Ambushed on the way: the party is shown at AR4600, south-east of the Nashkel Mines |
+| [bgt-patched-after-ambush.png](ambush-one-way-route/bgt-patched-after-ambush.png) | The same with the patch: the map opens between the two places |
+| [bgt-two-way-unpatched-24-hours.png](ambush-one-way-route/bgt-two-way-unpatched-24-hours.png) | Firewine Bridge to AR3300, a 16 hour trip, ambushed halfway: 24 hours left |
+| [bgt-two-way-patched-8-hours.png](ambush-one-way-route/bgt-two-way-patched-8-hours.png) | The same with the patch: 8 hours left |
 
 Game art in these captures belongs to its respective owners and is shown only to document bugs.
