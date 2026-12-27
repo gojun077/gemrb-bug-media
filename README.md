@@ -12,6 +12,7 @@ Please keep existing files in place under the same names: the reports link to th
 | [portrait-column](portrait-column) | Baldur's Gate and Baldur's Gate Trilogy: portraits cut off, overlapping or left behind in parties of 7 to 10 | [gemrb/gemrb#2712](https://github.com/gemrb/gemrb/issues/2712), fix in [#2713](https://github.com/gemrb/gemrb/pull/2713) |
 | [companion-dialogue](companion-dialogue) | Baldur's Gate II and Baldur's Gate Trilogy: a character who starts a dialogue with a non-party character has their line given to the other one | [gemrb/gemrb#2714](https://github.com/gemrb/gemrb/issues/2714), fix in [#2715](https://github.com/gemrb/gemrb/pull/2715) |
 | [see-dead-named-actor](see-dead-named-actor) | Baldur's Gate Trilogy with BG1 Unfinished Business: `See("ScriptName")` ignores named dead/corpse actors (`DLOSTKAG` in Kagain's caravan quest) | [gemrb/gemrb#2723](https://github.com/gemrb/gemrb/issues/2723), fix in [#2724](https://github.com/gemrb/gemrb/pull/2724) |
+| [portrait-column-snap](portrait-column-snap) | Baldur's Gate Trilogy: with 9 or 10 members, the last portraits are off the screen next to an open store or inventory | [gemrb/gemrb#2725](https://github.com/gemrb/gemrb/issues/2725), fix in [#2726](https://github.com/gemrb/gemrb/pull/2726) |
 
 ## world-map-unreachable
 
