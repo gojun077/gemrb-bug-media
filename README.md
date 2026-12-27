@@ -109,4 +109,16 @@ The portrait column next to an open window, with `MaxPartySize=10` and "Snap por
 | [bgt-store-9-members.png](portrait-column-snap/bgt-store-9-members.png) | Store, 9 members: the ninth portrait is cut off without the patch |
 | [bgt-inventory-10-members.png](portrait-column-snap/bgt-inventory-10-members.png) | Inventory, 10 members: the ninth portrait is cut off and the tenth is missing without the patch |
 
+## party-reform
+
+The "Remove party members" window at 1280x800, GemRB at commit 113346e1a, without and with the proposed patches. BG1 is unmodded; BGT is Baldur's Gate Trilogy.
+
+| File | Shows |
+| --- | --- |
+| [limit-seventh-joins-again.png](party-reform/limit-seventh-joins-again.png) | BG1, default limit of 6, after a removal and another character joining as seventh: the window stays closed without the patch (left) and opens again with it (right) |
+| [bg1-reform-8-members.png](party-reform/bg1-reform-8-members.png) | BG1, 8 members, limit 6: the eighth is missing without the patch (left) |
+| [bg1-reform-11-members.png](party-reform/bg1-reform-11-members.png) | BG1, 11 members, limit 10: only 7 are shown without the patch (left) |
+| [bgt-reform-10-members.png](party-reform/bgt-reform-10-members.png) | BGT, 10 members, limit 10: two portraits are under the buttons without the patch (top) |
+| [bgt-reform-11-members.png](party-reform/bgt-reform-11-members.png) | BGT, 11 members, limit 10: only 7 are shown without the patch (top) |
+
 Game art in these captures belongs to its respective owners and is shown only to document bugs.
