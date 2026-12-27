@@ -98,4 +98,14 @@ The portrait column with `MaxPartySize=10`. GemRB is at commit 7be01c551, with a
 | [bgt-patched-kagain-journal.png](see-dead-named-actor/bgt-patched-kagain-journal.png) | With the patch, after reply 2: `KAGAINCARAVAN` is `4` and the journal updates |
 | [bgt-unfinished-business-save-kagain-caravan.zip](see-dead-named-actor/bgt-unfinished-business-save-kagain-caravan.zip) | GemRB save in `AR6900` near the wrecked wagons (`000000020-kagain-quest-bug-gemrb`). It needs BGT, BG1 Unfinished Business v17.1, and 10pp (`MaxPartySize=10`) to load |
 
+## portrait-column-snap
+
+The portrait column next to an open window, with `MaxPartySize=10` and "Snap portrait window to top window" enabled. Baldur's Gate Trilogy at 1280x800, GemRB at commit 113346e1a: without the proposed patch on the left, with it on the right. The empty frame belongs to a companion without a portrait.
+
+| File | Shows |
+| --- | --- |
+| [bgt-store-10-members.png](portrait-column-snap/bgt-store-10-members.png) | Store, 10 members: the ninth portrait is cut off and the tenth is missing without the patch |
+| [bgt-store-9-members.png](portrait-column-snap/bgt-store-9-members.png) | Store, 9 members: the ninth portrait is cut off without the patch |
+| [bgt-inventory-10-members.png](portrait-column-snap/bgt-inventory-10-members.png) | Inventory, 10 members: the ninth portrait is cut off and the tenth is missing without the patch |
+
 Game art in these captures belongs to its respective owners and is shown only to document bugs.
