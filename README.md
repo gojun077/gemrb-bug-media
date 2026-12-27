@@ -11,6 +11,7 @@ Please keep existing files in place under the same names: the reports link to th
 | [ambush-one-way-route](ambush-one-way-route) | Baldur's Gate and Baldur's Gate Trilogy: wrong world map position or travel time after an ambush | [gemrb/gemrb#2710](https://github.com/gemrb/gemrb/issues/2710), fix in [#2711](https://github.com/gemrb/gemrb/pull/2711) |
 | [portrait-column](portrait-column) | Baldur's Gate and Baldur's Gate Trilogy: portraits cut off, overlapping or left behind in parties of 7 to 10 | [gemrb/gemrb#2712](https://github.com/gemrb/gemrb/issues/2712), fix in [#2713](https://github.com/gemrb/gemrb/pull/2713) |
 | [companion-dialogue](companion-dialogue) | Baldur's Gate II and Baldur's Gate Trilogy: a character who starts a dialogue with a non-party character has their line given to the other one | [gemrb/gemrb#2714](https://github.com/gemrb/gemrb/issues/2714), fix in [#2715](https://github.com/gemrb/gemrb/pull/2715) |
+| [see-dead-named-actor](see-dead-named-actor) | Baldur's Gate Trilogy with BG1 Unfinished Business: `See("ScriptName")` ignores named dead/corpse actors (`DLOSTKAG` in Kagain's caravan quest) | [gemrb/gemrb#2723](https://github.com/gemrb/gemrb/issues/2723), fix in [#2724](https://github.com/gemrb/gemrb/pull/2724) |
 
 ## world-map-unreachable
 
@@ -83,5 +84,18 @@ The portrait column with `MaxPartySize=10`. GemRB is at commit 7be01c551, with a
 | [bgt-patched-quest-continues.png](companion-dialogue/bgt-patched-quest-continues.png) | With the patch, inside the tavern: the quest continues |
 | [bg2-save-minsc-and-jaheira.zip](companion-dialogue/bg2-save-minsc-and-jaheira.zip) | GemRB save for unmodded Baldur's Gate II with Throne of Bhaal, in the opening dungeon |
 | [bgt-unfinished-business-save-before-billy.zip](companion-dialogue/bgt-unfinished-business-save-before-billy.zip) | GemRB save just before Billy. It needs Baldur's Gate Trilogy and Unfinished Business to load |
+
+## see-dead-named-actor
+
+`See("DLOSTKAG")` in `KAGAIN.BCS` on Coast Way (`AR6900`) for BG1 Unfinished Business v17.1 Component 4 (*Finishable Kagain Caravan Quest*). GemRB is at commit `92567ea09` (`peter-bgt-playthrough`, matching upstream PR branch `b5b96482a` off `113346e1a`), with and without the proposed patch.
+
+| File | Shows |
+| --- | --- |
+| [bgt-unpatched-kagain-at-corpse.png](see-dead-named-actor/bgt-unpatched-kagain-at-corpse.png) | Unpatched BGT: Kagain stands directly on Eddard Silvershield's corpse at `(3849, 2581)`; `KAGAINCARAVAN` stays `2` and no dialogue opens |
+| [bgt-unpatched-kagain-at-corpse.mp4](see-dead-named-actor/bgt-unpatched-kagain-at-corpse.mp4) | The same, recorded |
+| [bgt-patched-kagain-dialogue.png](see-dead-named-actor/bgt-patched-kagain-dialogue.png) | With the proposed patch: Kagain automatically starts `KAGAIJ.DLG` state 0 upon approaching the corpse |
+| [bgt-patched-kagain-dialogue.mp4](see-dead-named-actor/bgt-patched-kagain-dialogue.mp4) | The same, recorded through reply 2 and journal update |
+| [bgt-patched-kagain-journal.png](see-dead-named-actor/bgt-patched-kagain-journal.png) | With the patch, after reply 2: `KAGAINCARAVAN` is `4` and the journal updates |
+| [bgt-unfinished-business-save-kagain-caravan.zip](see-dead-named-actor/bgt-unfinished-business-save-kagain-caravan.zip) | GemRB save in `AR6900` near the wrecked wagons (`000000020-kagain-quest-bug-gemrb`). It needs BGT, BG1 Unfinished Business v17.1, and 10pp (`MaxPartySize=10`) to load |
 
 Game art in these captures belongs to its respective owners and is shown only to document bugs.
