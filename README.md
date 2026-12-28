@@ -14,6 +14,7 @@ Please keep existing files in place under the same names: the reports link to th
 | [see-dead-named-actor](see-dead-named-actor) | Baldur's Gate Trilogy with BG1 Unfinished Business: `See("ScriptName")` ignores named dead/corpse actors (`DLOSTKAG` in Kagain's caravan quest) | [gemrb/gemrb#2723](https://github.com/gemrb/gemrb/issues/2723), fix in [#2724](https://github.com/gemrb/gemrb/pull/2724) |
 | [portrait-column-snap](portrait-column-snap) | Baldur's Gate Trilogy: with 9 or 10 members, the last portraits are off the screen next to an open store or inventory | [gemrb/gemrb#2725](https://github.com/gemrb/gemrb/issues/2725), fix in [#2726](https://github.com/gemrb/gemrb/pull/2726) |
 | [party-reform](party-reform) | Baldur's Gate and Baldur's Gate Trilogy: the "Remove party members" window hides members of bigger parties, and the party limit stays off after it was shown | [gemrb/gemrb#2728](https://github.com/gemrb/gemrb/issues/2728), fix in [#2729](https://github.com/gemrb/gemrb/pull/2729); [gemrb/gemrb#2727](https://github.com/gemrb/gemrb/issues/2727), fix in [#2730](https://github.com/gemrb/gemrb/pull/2730) |
+| [tenya-hostile-after-plea](tenya-hostile-after-plea) | Baldur's Gate and Baldur's Gate Trilogy: Tenya turns hostile again after her plea is accepted if a spell is still in flight | Report to follow |
 
 ## world-map-unreachable
 
@@ -121,5 +122,20 @@ The "Remove party members" window at 1280x800, GemRB at commit 113346e1a, withou
 | [bg1-reform-11-members.png](party-reform/bg1-reform-11-members.png) | BG1, 11 members, limit 10: only 7 are shown without the patch (left) |
 | [bgt-reform-10-members.png](party-reform/bgt-reform-10-members.png) | BGT, 10 members, limit 10: two portraits are under the buttons without the patch (top) |
 | [bgt-reform-11-members.png](party-reform/bgt-reform-11-members.png) | BGT, 11 members, limit 10: only 7 are shown without the patch (top) |
+
+## tenya-hostile-after-plea
+
+Two mages cast Magic Missile at Tenya. The first spell makes her plead; the second is still in the air when the party accepts. Unmodded Baldur's Gate with Tales of the Sword Coast, GemRB at commit 874bf8de6. The spells were ordered from the console.
+
+| File | Shows |
+| --- | --- |
+| [bg1-tenya-hostile-again.mp4](tenya-hostile-after-plea/bg1-tenya-hostile-again.mp4) | The whole fight, recorded |
+| [bg1-tenya-hostile-again.gif](tenya-hostile-after-plea/bg1-tenya-hostile-again.gif) | The same, shortened |
+| [bg1-1-plea-missile-in-flight.png](tenya-hostile-after-plea/bg1-1-plea-missile-in-flight.png) | She pleads while the second missiles hang in the air |
+| [bg1-2-neutral-missile-hits.png](tenya-hostile-after-plea/bg1-2-neutral-missile-hits.png) | After accepting, she is neutral when they hit |
+| [bg1-3-hostile-again.png](tenya-hostile-after-plea/bg1-3-hostile-again.png) | Seconds later she attacks |
+| [bg1-save-before-tenya.zip](tenya-hostile-after-plea/bg1-save-before-tenya.zip) | GemRB save for unmodded Baldur's Gate with Tales of the Sword Coast: a test party next to Tenya |
+| [bgt-tenya.baf](tenya-hostile-after-plea/bgt-tenya.baf) | Workaround script for Baldur's Gate Trilogy, readable source |
+| [bgt-tenya.bcs](tenya-hostile-after-plea/bgt-tenya.bcs) | The same, compiled. Copy it to the game's `override` folder as `tenya.bcs`. Tested only with Baldur's Gate Trilogy in GemRB |
 
 Game art in these captures belongs to its respective owners and is shown only to document bugs.

@@ -1,0 +1,33 @@
+// Workaround for Baldur's Gate Trilogy: replaces TENYA.BCS. bgt-tenya.bcs is the compiled version.
+
+// Once her plea is accepted: forget earlier hits and start a short grace period
+IF
+  Global("TenyaHit","GLOBAL",2)
+  Allegiance(Myself,NEUTRAL)
+  Global("PJTenyaCalm","LOCALS",0)
+THEN
+  RESPONSE #100
+    SetGlobal("PJTenyaCalm","LOCALS",1)
+    SetGlobalTimer("PJTenyaCalmT","LOCALS",3)
+END
+
+// Ignore party hits during the grace period, before WTASIGHT.BCS can run Enemy()
+IF
+  Global("TenyaHit","GLOBAL",2)
+  Allegiance(Myself,NEUTRAL)
+  GlobalTimerNotExpired("PJTenyaCalmT","LOCALS")
+  AttackedBy([GOODCUTOFF],DEFAULT)
+THEN
+  RESPONSE #100
+    NoAction()
+END
+
+// The original script
+IF
+  HitBy([PC],CRUSHING)
+  GlobalLT("TenyaHit","GLOBAL",2)
+THEN
+  RESPONSE #100
+    SetGlobal("TenyaHit","GLOBAL",1)
+    Dialogue([PC])
+END
