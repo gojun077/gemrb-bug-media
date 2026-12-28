@@ -14,7 +14,7 @@ Please keep existing files in place under the same names: the reports link to th
 | [see-dead-named-actor](see-dead-named-actor) | Baldur's Gate Trilogy with BG1 Unfinished Business: `See("ScriptName")` ignores named dead/corpse actors (`DLOSTKAG` in Kagain's caravan quest) | [gemrb/gemrb#2723](https://github.com/gemrb/gemrb/issues/2723), fix in [#2724](https://github.com/gemrb/gemrb/pull/2724) |
 | [portrait-column-snap](portrait-column-snap) | Baldur's Gate Trilogy: with 9 or 10 members, the last portraits are off the screen next to an open store or inventory | [gemrb/gemrb#2725](https://github.com/gemrb/gemrb/issues/2725), fix in [#2726](https://github.com/gemrb/gemrb/pull/2726) |
 | [party-reform](party-reform) | Baldur's Gate and Baldur's Gate Trilogy: the "Remove party members" window hides members of bigger parties, and the party limit stays off after it was shown | [gemrb/gemrb#2728](https://github.com/gemrb/gemrb/issues/2728), fix in [#2729](https://github.com/gemrb/gemrb/pull/2729); [gemrb/gemrb#2727](https://github.com/gemrb/gemrb/issues/2727), fix in [#2730](https://github.com/gemrb/gemrb/pull/2730) |
-| [tenya-hostile-after-plea](tenya-hostile-after-plea) | Baldur's Gate and Baldur's Gate Trilogy: Tenya turns hostile again after her plea is accepted if a spell is still in flight | Report to follow |
+| [tenya-hostile-after-plea](tenya-hostile-after-plea) | Baldur's Gate and Baldur's Gate Trilogy: Tenya turns hostile again after her plea is accepted if a spell is still in flight | [gemrb/gemrb#2751](https://github.com/gemrb/gemrb/issues/2751) |
 
 ## world-map-unreachable
 
