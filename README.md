@@ -135,6 +135,7 @@ Two mages cast Magic Missile at Tenya. The first spell makes her plead; the seco
 | [bg1-2-neutral-missile-hits.png](tenya-hostile-after-plea/bg1-2-neutral-missile-hits.png) | After accepting, she is neutral when they hit |
 | [bg1-3-hostile-again.png](tenya-hostile-after-plea/bg1-3-hostile-again.png) | Seconds later she attacks |
 | [bg1-save-before-tenya.zip](tenya-hostile-after-plea/bg1-save-before-tenya.zip) | GemRB save for unmodded Baldur's Gate with Tales of the Sword Coast: a test party next to Tenya |
+| [bgt-first-script-and-new-script.png](tenya-hostile-after-plea/bgt-first-script-and-new-script.png) | Baldur's Gate Trilogy, eight mages casting at once: with the first version of the script she is killed by late missiles after her plea is accepted (left); with the current one she lives and stays neutral (right) |
 | [bgt-tenya.baf](tenya-hostile-after-plea/bgt-tenya.baf) | Workaround script for Baldur's Gate Trilogy, readable source |
 | [bgt-tenya.bcs](tenya-hostile-after-plea/bgt-tenya.bcs) | The same, compiled. Copy it to the game's `override` folder as `tenya.bcs`. Tested only with Baldur's Gate Trilogy in GemRB |
 
