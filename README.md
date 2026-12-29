@@ -16,6 +16,7 @@ Please keep existing files in place under the same names: the reports link to th
 | [party-reform](party-reform) | Baldur's Gate and Baldur's Gate Trilogy: the "Remove party members" window hides members of bigger parties, and the party limit stays off after it was shown | [gemrb/gemrb#2728](https://github.com/gemrb/gemrb/issues/2728), fix in [#2729](https://github.com/gemrb/gemrb/pull/2729); [gemrb/gemrb#2727](https://github.com/gemrb/gemrb/issues/2727), fix in [#2730](https://github.com/gemrb/gemrb/pull/2730) |
 | [tenya-hostile-after-plea](tenya-hostile-after-plea) | Baldur's Gate and Baldur's Gate Trilogy: Tenya turns hostile again after her plea is accepted if a spell is still in flight | [gemrb/gemrb#2751](https://github.com/gemrb/gemrb/issues/2751), BGT workaround in [#2752](https://github.com/gemrb/gemrb/pull/2752) |
 | [bcs-blank-line](bcs-blank-line) | Baldur's Gate Trilogy: scripts are cut off at a blank line, so the gnolls around Drizzt never fight back | [gemrb/gemrb#2757](https://github.com/gemrb/gemrb/issues/2757), fix in [#2758](https://github.com/gemrb/gemrb/pull/2758) |
+| [store-buyer-icon](store-buyer-icon) | Baldur's Gate II and Baldur's Gate Trilogy: the "S" in the store window marks the wrong party member | Report to follow |
 
 ## world-map-unreachable
 
@@ -155,5 +156,19 @@ Drizzt's fight in Baldur's Gate Trilogy v1.23.1 (AR3100), with its original `GNO
 | [bgt-unpatched-fight.png](bcs-blank-line/bgt-unpatched-fight.png), [bgt-unpatched-drizzt-after.png](bcs-blank-line/bgt-unpatched-drizzt-after.png) | The left halves on their own |
 | [bgt-patched-fight.png](bcs-blank-line/bgt-patched-fight.png), [bgt-patched-drizzt-after.png](bcs-blank-line/bgt-patched-drizzt-after.png) | The right halves on their own |
 | [bgt-save-before-drizzt.zip](bcs-blank-line/bgt-save-before-drizzt.zip) | GemRB save on AR3100, east of Drizzt. It was made with Baldur's Gate Trilogy, BG1 Unfinished Business v17.1 and 10 party members (`MaxPartySize=10`) |
+
+## store-buyer-icon
+
+Three store visits in Baldur's Gate Trilogy (AR6701, Thunderhammer Smithy), from the same save with the same clicks: Jun talks, Jun talks again, then Edwin talks. GemRB is at commit 0004dc348, with and without the proposed patch. The red boxes were added to show where the "S" is.
+
+| File | Shows |
+| --- | --- |
+| [bgt-without-and-with-fix.png](store-buyer-icon/bgt-without-and-with-fix.png) | All three visits, without the fix (top) and with it (bottom) |
+| [bgt-side-by-side.mp4](store-buyer-icon/bgt-side-by-side.mp4) | The three visits, without the fix on the left and with it on the right |
+| [bgt-unpatched-three-visits.mp4](store-buyer-icon/bgt-unpatched-three-visits.mp4), [bgt-patched-three-visits.mp4](store-buyer-icon/bgt-patched-three-visits.mp4) | The two recordings on their own |
+| [bgt-unpatched-first-visit.png](store-buyer-icon/bgt-unpatched-first-visit.png) | Without the fix: Jun (position 8) talked to the smith, but the "S" is on Kagain (position 1) |
+| [bgt-patched-first-visit.png](store-buyer-icon/bgt-patched-first-visit.png) | With the fix: the "S" is on Jun |
+| [bg2-without-and-with-fix.png](store-buyer-icon/bg2-without-and-with-fix.png) | Unmodded Baldur's Gate II: Imoen (position 2) talked to Ribald, without the fix (left) and with it (right) |
+| [bgt-save-at-smithy.zip](store-buyer-icon/bgt-save-at-smithy.zip) | GemRB save in the smithy. It was made with Baldur's Gate Trilogy, BG1 Unfinished Business v17.1 and 10 party members (`MaxPartySize=10`) |
 
 Game art in these captures belongs to its respective owners and is shown only to document bugs.
