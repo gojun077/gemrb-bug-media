@@ -16,7 +16,7 @@ Please keep existing files in place under the same names: the reports link to th
 | [party-reform](party-reform) | Baldur's Gate and Baldur's Gate Trilogy: the "Remove party members" window hides members of bigger parties, and the party limit stays off after it was shown | [gemrb/gemrb#2728](https://github.com/gemrb/gemrb/issues/2728), fix in [#2729](https://github.com/gemrb/gemrb/pull/2729); [gemrb/gemrb#2727](https://github.com/gemrb/gemrb/issues/2727), fix in [#2730](https://github.com/gemrb/gemrb/pull/2730) |
 | [tenya-hostile-after-plea](tenya-hostile-after-plea) | Baldur's Gate and Baldur's Gate Trilogy: Tenya turns hostile again after her plea is accepted if a spell is still in flight | [gemrb/gemrb#2751](https://github.com/gemrb/gemrb/issues/2751), BGT workaround in [#2752](https://github.com/gemrb/gemrb/pull/2752) |
 | [bcs-blank-line](bcs-blank-line) | Baldur's Gate Trilogy: scripts are cut off at a blank line, so the gnolls around Drizzt never fight back | [gemrb/gemrb#2757](https://github.com/gemrb/gemrb/issues/2757), fix in [#2758](https://github.com/gemrb/gemrb/pull/2758) |
-| [store-buyer-icon](store-buyer-icon) | Baldur's Gate II and Baldur's Gate Trilogy: the "S" in the store window marks the wrong party member | Report to follow |
+| [store-buyer-icon](store-buyer-icon) | Baldur's Gate II and Baldur's Gate Trilogy: the "S" in the store window marks the wrong party member | [gemrb/gemrb#2760](https://github.com/gemrb/gemrb/issues/2760), fix in [#2761](https://github.com/gemrb/gemrb/pull/2761) |
 
 ## world-map-unreachable
 
