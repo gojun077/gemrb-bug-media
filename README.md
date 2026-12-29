@@ -15,6 +15,7 @@ Please keep existing files in place under the same names: the reports link to th
 | [portrait-column-snap](portrait-column-snap) | Baldur's Gate Trilogy: with 9 or 10 members, the last portraits are off the screen next to an open store or inventory | [gemrb/gemrb#2725](https://github.com/gemrb/gemrb/issues/2725), fix in [#2726](https://github.com/gemrb/gemrb/pull/2726) |
 | [party-reform](party-reform) | Baldur's Gate and Baldur's Gate Trilogy: the "Remove party members" window hides members of bigger parties, and the party limit stays off after it was shown | [gemrb/gemrb#2728](https://github.com/gemrb/gemrb/issues/2728), fix in [#2729](https://github.com/gemrb/gemrb/pull/2729); [gemrb/gemrb#2727](https://github.com/gemrb/gemrb/issues/2727), fix in [#2730](https://github.com/gemrb/gemrb/pull/2730) |
 | [tenya-hostile-after-plea](tenya-hostile-after-plea) | Baldur's Gate and Baldur's Gate Trilogy: Tenya turns hostile again after her plea is accepted if a spell is still in flight | [gemrb/gemrb#2751](https://github.com/gemrb/gemrb/issues/2751), BGT workaround in [#2752](https://github.com/gemrb/gemrb/pull/2752) |
+| [bcs-blank-line](bcs-blank-line) | Baldur's Gate Trilogy: scripts are cut off at a blank line, so the gnolls around Drizzt never fight back | not reported yet |
 
 ## world-map-unreachable
 
@@ -138,5 +139,21 @@ Two mages cast Magic Missile at Tenya. The first spell makes her plead; the seco
 | [bgt-first-script-and-new-script.png](tenya-hostile-after-plea/bgt-first-script-and-new-script.png) | Baldur's Gate Trilogy, eight mages casting at once: with the first version of the script she is killed by late missiles after her plea is accepted (left); with the current one she lives and stays neutral (right) |
 | [bgt-tenya.baf](tenya-hostile-after-plea/bgt-tenya.baf) | Workaround script for Baldur's Gate Trilogy, readable source |
 | [bgt-tenya.bcs](tenya-hostile-after-plea/bgt-tenya.bcs) | The same, compiled. Copy it to the game's `override` folder as `tenya.bcs`. Tested only with Baldur's Gate Trilogy in GemRB |
+
+## bcs-blank-line
+
+Drizzt's fight in Baldur's Gate Trilogy v1.23.1 (AR3100), with its original `GNOLLDR.BCS`. Both runs use the same save and the same orders. GemRB is at commit 874bf8de6, without and with the proposed fix; only the core library differs. The moves and attacks were ordered by a script. The wolf is a random spawn and appeared in both runs.
+
+| File | Shows |
+| --- | --- |
+| [bgt-side-by-side.gif](bcs-blank-line/bgt-side-by-side.gif) | The fight and Drizzt's reaction, without the fix on the left and with it on the right. Shortened |
+| [bgt-side-by-side.mp4](bcs-blank-line/bgt-side-by-side.mp4) | The same in full resolution |
+| [bgt-unpatched-drizzt-fight.mp4](bcs-blank-line/bgt-unpatched-drizzt-fight.mp4) | Without the fix, the whole encounter: the gnolls never attack |
+| [bgt-patched-drizzt-fight.mp4](bcs-blank-line/bgt-patched-drizzt-fight.mp4) | With the fix, the whole encounter: the gnolls attack |
+| [bgt-without-and-with-fix-fight.png](bcs-blank-line/bgt-without-and-with-fix-fight.png) | Early in the fight: the gnolls stand in their starting places without the fix (left) and close in on Drizzt with it (right) |
+| [bgt-without-and-with-fix-drizzt-after.png](bcs-blank-line/bgt-without-and-with-fix-drizzt-after.png) | Drizzt after the fight: he says the party stayed out of it (left) or thanks it (right) |
+| [bgt-unpatched-fight.png](bcs-blank-line/bgt-unpatched-fight.png), [bgt-unpatched-drizzt-after.png](bcs-blank-line/bgt-unpatched-drizzt-after.png) | The left halves on their own |
+| [bgt-patched-fight.png](bcs-blank-line/bgt-patched-fight.png), [bgt-patched-drizzt-after.png](bcs-blank-line/bgt-patched-drizzt-after.png) | The right halves on their own |
+| [bgt-save-before-drizzt.zip](bcs-blank-line/bgt-save-before-drizzt.zip) | GemRB save on AR3100, east of Drizzt. It was made with Baldur's Gate Trilogy, BG1 Unfinished Business v17.1 and 10 party members (`MaxPartySize=10`) |
 
 Game art in these captures belongs to its respective owners and is shown only to document bugs.
