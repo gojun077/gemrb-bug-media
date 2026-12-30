@@ -17,8 +17,8 @@ Please keep existing files in place under the same names: the reports link to th
 | [tenya-hostile-after-plea](tenya-hostile-after-plea) | Baldur's Gate and Baldur's Gate Trilogy: Tenya turns hostile again after her plea is accepted if a spell is still in flight | [gemrb/gemrb#2751](https://github.com/gemrb/gemrb/issues/2751), BGT workaround in [#2752](https://github.com/gemrb/gemrb/pull/2752) |
 | [bcs-blank-line](bcs-blank-line) | Baldur's Gate Trilogy: scripts are cut off at a blank line, so the gnolls around Drizzt never fight back | [gemrb/gemrb#2757](https://github.com/gemrb/gemrb/issues/2757), fix in [#2758](https://github.com/gemrb/gemrb/pull/2758) |
 | [store-buyer-icon](store-buyer-icon) | Baldur's Gate II and Baldur's Gate Trilogy: the "S" in the store window marks the wrong party member | [gemrb/gemrb#2760](https://github.com/gemrb/gemrb/issues/2760), fix in [#2761](https://github.com/gemrb/gemrb/pull/2761) |
-| [petrified-kill](petrified-kill) | Baldur's Gate Trilogy: a petrified creature that was killed is back after an area change (skeleton in Durlag's Tower) | Report to follow |
-| [stuck-after-escape](stuck-after-escape) | Baldur's Gate Trilogy: a creature that is leaving gets stuck if the party changes area first (Ike at Durlag's Tower) | Report to follow |
+| [petrified-kill](petrified-kill) | Baldur's Gate Trilogy: a petrified creature that was killed is back after an area change (skeleton in Durlag's Tower) | [gemrb/gemrb#2765](https://github.com/gemrb/gemrb/issues/2765), fix in [#2766](https://github.com/gemrb/gemrb/pull/2766) |
+| [stuck-after-escape](stuck-after-escape) | Baldur's Gate Trilogy: a creature that is leaving gets stuck if the party changes area first (Ike at Durlag's Tower) | [gemrb/gemrb#2767](https://github.com/gemrb/gemrb/issues/2767), fix in [#2768](https://github.com/gemrb/gemrb/pull/2768) |
 
 ## world-map-unreachable
 
