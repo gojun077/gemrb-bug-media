@@ -17,6 +17,8 @@ Please keep existing files in place under the same names: the reports link to th
 | [tenya-hostile-after-plea](tenya-hostile-after-plea) | Baldur's Gate and Baldur's Gate Trilogy: Tenya turns hostile again after her plea is accepted if a spell is still in flight | [gemrb/gemrb#2751](https://github.com/gemrb/gemrb/issues/2751), BGT workaround in [#2752](https://github.com/gemrb/gemrb/pull/2752) |
 | [bcs-blank-line](bcs-blank-line) | Baldur's Gate Trilogy: scripts are cut off at a blank line, so the gnolls around Drizzt never fight back | [gemrb/gemrb#2757](https://github.com/gemrb/gemrb/issues/2757), fix in [#2758](https://github.com/gemrb/gemrb/pull/2758) |
 | [store-buyer-icon](store-buyer-icon) | Baldur's Gate II and Baldur's Gate Trilogy: the "S" in the store window marks the wrong party member | [gemrb/gemrb#2760](https://github.com/gemrb/gemrb/issues/2760), fix in [#2761](https://github.com/gemrb/gemrb/pull/2761) |
+| [petrified-kill](petrified-kill) | Baldur's Gate Trilogy: a petrified creature that was killed is back after an area change (skeleton in Durlag's Tower) | Report to follow |
+| [stuck-after-escape](stuck-after-escape) | Baldur's Gate Trilogy: a creature that is leaving gets stuck if the party changes area first (Ike at Durlag's Tower) | Report to follow |
 
 ## world-map-unreachable
 
@@ -170,5 +172,27 @@ Three store visits in Baldur's Gate Trilogy (AR6701, Thunderhammer Smithy), from
 | [bgt-patched-first-visit.png](store-buyer-icon/bgt-patched-first-visit.png) | With the fix: the "S" is on Jun |
 | [bg2-without-and-with-fix.png](store-buyer-icon/bg2-without-and-with-fix.png) | Unmodded Baldur's Gate II: Imoen (position 2) talked to Ribald, without the fix (left) and with it (right) |
 | [bgt-save-at-smithy.zip](store-buyer-icon/bgt-save-at-smithy.zip) | GemRB save in the smithy. It was made with Baldur's Gate Trilogy, BG1 Unfinished Business v17.1 and 10 party members (`MaxPartySize=10`) |
+
+## petrified-kill
+
+The petrified skeleton on the ground floor of Durlag's Tower (ARD002), killed with a Fireball. The party then leaves and comes back. GemRB is at commit 8634730de, with and without the proposed patch. A script moved the party and cast the spell. The red boxes were added.
+
+| File | Shows |
+| --- | --- |
+| [without-and-with-fix.png](petrified-kill/without-and-with-fix.png) | Before the kill, and after returning without and with the fix |
+| [side-by-side.mp4](petrified-kill/side-by-side.mp4) | The whole run, without the fix on the left and with it on the right |
+| [unpatched.mp4](petrified-kill/unpatched.mp4), [patched.mp4](petrified-kill/patched.mp4) | The two recordings on their own |
+| [bgt-save-petrified-skeleton.zip](petrified-kill/bgt-save-petrified-skeleton.zip) | GemRB save next to the skeleton. It was made with Baldur's Gate Trilogy, BG1 Unfinished Business v17.1 and 10 party members (`MaxPartySize=10`) |
+
+## stuck-after-escape
+
+Ike leaves the door of Durlag's Tower (ARD000), and the party enters before he is gone and comes back. GemRB is at commit 8634730de, with and without the proposed patch. In the recordings a script moved the party and gave Ike the last order of his speech. The red boxes were added.
+
+| File | Shows |
+| --- | --- |
+| [without-and-with-fix.png](stuck-after-escape/without-and-with-fix.png) | The door after returning, without and with the fix |
+| [side-by-side.mp4](stuck-after-escape/side-by-side.mp4) | The whole run, without the fix on the left and with it on the right |
+| [unpatched.mp4](stuck-after-escape/unpatched.mp4), [patched.mp4](stuck-after-escape/patched.mp4) | The two recordings on their own |
+| [bgt-save-with-ike.zip](stuck-after-escape/bgt-save-with-ike.zip) | GemRB save next to Ike, before his speech at the door. A script moved both there. It was made with Baldur's Gate Trilogy, BG1 Unfinished Business v17.1 and 10 party members (`MaxPartySize=10`) |
 
 Game art in these captures belongs to its respective owners and is shown only to document bugs.
