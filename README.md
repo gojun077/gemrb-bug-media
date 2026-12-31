@@ -19,6 +19,7 @@ Please keep existing files in place under the same names: the reports link to th
 | [store-buyer-icon](store-buyer-icon) | Baldur's Gate II and Baldur's Gate Trilogy: the "S" in the store window marks the wrong party member | [gemrb/gemrb#2760](https://github.com/gemrb/gemrb/issues/2760), fix in [#2761](https://github.com/gemrb/gemrb/pull/2761) |
 | [petrified-kill](petrified-kill) | Baldur's Gate Trilogy: a petrified creature that was killed is back after an area change (skeleton in Durlag's Tower) | [gemrb/gemrb#2765](https://github.com/gemrb/gemrb/issues/2765), fix in [#2766](https://github.com/gemrb/gemrb/pull/2766) |
 | [stuck-after-escape](stuck-after-escape) | Baldur's Gate Trilogy: a creature that is leaving gets stuck if the party changes area first (Ike at Durlag's Tower) | [gemrb/gemrb#2767](https://github.com/gemrb/gemrb/issues/2767), fix in [#2768](https://github.com/gemrb/gemrb/pull/2768) |
+| [bcs-empty-condition](bcs-empty-condition) | Classic Baldur's Gate II: does a script block without triggers run? | [gemrb/gemrb#2769](https://github.com/gemrb/gemrb/pull/2769) |
 
 ## world-map-unreachable
 
@@ -194,5 +195,14 @@ Ike leaves the door of Durlag's Tower (ARD000), and the party enters before he i
 | [side-by-side.mp4](stuck-after-escape/side-by-side.mp4) | The whole run, without the fix on the left and with it on the right |
 | [unpatched.mp4](stuck-after-escape/unpatched.mp4), [patched.mp4](stuck-after-escape/patched.mp4) | The two recordings on their own |
 | [bgt-save-with-ike.zip](stuck-after-escape/bgt-save-with-ike.zip) | GemRB save next to Ike, before his speech at the door. A script moved both there. It was made with Baldur's Gate Trilogy, BG1 Unfinished Business v17.1 and 10 party members (`MaxPartySize=10`) |
+
+## bcs-empty-condition
+
+Classic Baldur's Gate II: Throne of Bhaal (26498) under Wine. I isolated the last block of `KOBOLD.BCS`, keeping its `RandomWalk()` response intact. Each run starts from the same tutorial save (AR0015) and spawns the same neutral 24 HP kobold. Only the condition changes. The comparison shows the isolated block, not the full script.
+
+| File | Shows |
+| --- | --- |
+| [side-by-side.mp4](bcs-empty-condition/side-by-side.mp4) | The green kobold walks with the original empty condition (left) and `True()` (middle), and stays put with `False()` (right) |
+| [positions.png](bcs-empty-condition/positions.png) | The same three runs just after spawn and 6.5 seconds later |
 
 Game art in these captures belongs to its respective owners and is shown only to document bugs.
